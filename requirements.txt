@@ -1,0 +1,12 @@
+Flask
+pandas
+matplotlib
+seaborn
+openpyxl
+XlsxWriter
+Werkzeug
+itsdangerous
+Jinja2
+MarkupSafe
+six
+xlrd
